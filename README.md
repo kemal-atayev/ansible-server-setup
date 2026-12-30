@@ -1,6 +1,6 @@
 # ansible-server-setup
 
-![Lint](https://github.com/Kemalstudio/ansible-server-setup/actions/workflows/lint.yml/badge.svg)
+![Lint](https://github.com/kemal-atayev/ansible-server-setup/actions/workflows/lint.yml/badge.svg)
 
 Ansible playbook that turns a fresh **Ubuntu Server** into a secured, ready-to-use machine with one command.
 
